@@ -1,0 +1,251 @@
+{
+  "counts": {
+    "train": {
+      "indian market": 599,
+      "onion": 849,
+      "potato": 898,
+      "tomato": 789,
+      "TOTAL": 3135
+    },
+    "test": {
+      "indian market": 81,
+      "onion": 83,
+      "potato": 81,
+      "tomato": 106,
+      "TOTAL": 351
+    }
+  },
+  "img_size": [
+    160,
+    160
+  ],
+  "split_sizes": {
+    "train": 2508,
+    "val": 627,
+    "test": 351
+  },
+  "models": [
+    {
+      "model": "Baseline CNN",
+      "epochs_ran": 12,
+      "params": 6647492,
+      "train_accuracy": 0.9725,
+      "val_accuracy": 0.8038,
+      "test_accuracy": 0.7521,
+      "overfit_gap": 0.1687,
+      "macro_f1": 0.7392
+    },
+    {
+      "model": "Regularized CNN",
+      "epochs_ran": 18,
+      "params": 111460,
+      "train_accuracy": 0.8991,
+      "val_accuracy": 0.8772,
+      "test_accuracy": 0.8661,
+      "overfit_gap": 0.0219,
+      "macro_f1": 0.8555
+    },
+    {
+      "model": "MobileNet",
+      "epochs_ran": 13,
+      "params": 3364676,
+      "train_accuracy": 0.9872,
+      "val_accuracy": 0.9617,
+      "test_accuracy": 0.906,
+      "overfit_gap": 0.0255,
+      "macro_f1": 0.901
+    },
+    {
+      "model": "ResNet50",
+      "epochs_ran": 11,
+      "params": 23858692,
+      "train_accuracy": 0.9984,
+      "val_accuracy": 0.9729,
+      "test_accuracy": 0.9202,
+      "overfit_gap": 0.0255,
+      "macro_f1": 0.9154
+    },
+    {
+      "model": "VGG19",
+      "epochs_ran": 12,
+      "params": 20092612,
+      "train_accuracy": 0.9733,
+      "val_accuracy": 0.9553,
+      "test_accuracy": 0.943,
+      "overfit_gap": 0.0179,
+      "macro_f1": 0.9392
+    }
+  ],
+  "best_model": "VGG19",
+  "best_model_test_report": {
+    "indian market": {
+      "precision": 0.9722222222222222,
+      "recall": 0.8641975308641975,
+      "f1-score": 0.9150326797385621,
+      "support": 81.0
+    },
+    "onion": {
+      "precision": 0.927710843373494,
+      "recall": 0.927710843373494,
+      "f1-score": 0.927710843373494,
+      "support": 83.0
+    },
+    "potato": {
+      "precision": 0.8681318681318682,
+      "recall": 0.9753086419753086,
+      "f1-score": 0.9186046511627907,
+      "support": 81.0
+    },
+    "tomato": {
+      "precision": 1.0,
+      "recall": 0.9905660377358491,
+      "f1-score": 0.995260663507109,
+      "support": 106.0
+    },
+    "accuracy": 0.9430199430199431,
+    "macro avg": {
+      "precision": 0.9420162334318961,
+      "recall": 0.9394457634872122,
+      "f1-score": 0.9391522094454888,
+      "support": 351.0
+    },
+    "weighted avg": {
+      "precision": 0.9460646191415423,
+      "recall": 0.9430199430199431,
+      "f1-score": 0.9430833451132852,
+      "support": 351.0
+    }
+  },
+  "confusion_matrices": {
+    "Baseline CNN": [
+      [
+        41,
+        21,
+        19,
+        0
+      ],
+      [
+        0,
+        59,
+        24,
+        0
+      ],
+      [
+        5,
+        7,
+        69,
+        0
+      ],
+      [
+        1,
+        7,
+        3,
+        95
+      ]
+    ],
+    "Regularized CNN": [
+      [
+        68,
+        11,
+        2,
+        0
+      ],
+      [
+        6,
+        59,
+        18,
+        0
+      ],
+      [
+        6,
+        4,
+        71,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        106
+      ]
+    ],
+    "MobileNet": [
+      [
+        69,
+        10,
+        2,
+        0
+      ],
+      [
+        0,
+        74,
+        9,
+        0
+      ],
+      [
+        0,
+        12,
+        69,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        106
+      ]
+    ],
+    "ResNet50": [
+      [
+        74,
+        7,
+        0,
+        0
+      ],
+      [
+        0,
+        80,
+        3,
+        0
+      ],
+      [
+        1,
+        17,
+        63,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        106
+      ]
+    ],
+    "VGG19": [
+      [
+        70,
+        5,
+        6,
+        0
+      ],
+      [
+        0,
+        77,
+        6,
+        0
+      ],
+      [
+        1,
+        1,
+        79,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        105
+      ]
+    ]
+  }
+}
