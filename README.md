@@ -9,6 +9,8 @@
 
 End-to-end 4-class Computer Vision classification pipeline built on **3,486 Ninjacart scraped market & produce images** (`indian market`, `onion`, `potato`, `tomato`), progressing from an overfitting **Baseline CNN** to a **Regularized CNN**, and benchmarking **MobileNet**, **ResNet50**, and **VGG19** transfer learning architectures.
 
+
+**Live Streamlit App:** [https://pritampalit-official-ninjacart-cv-classification-app-8z568t.streamlit.app/](https://pritampalit-official-ninjacart-cv-classification-app-8z568t.streamlit.app/)
 </div>
 
 ---
